@@ -7,9 +7,11 @@
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0F172A?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn" /></a>
-  <a href="mailto:devarshsoni38@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-0F172A?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email" /></a>
-  <a href="https://github.com/devarsh790?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-0F172A?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Repositories" /></a>
+  <a href="mailto:devarshsoni38@gmail.com"><img src="https://img.shields.io/badge/✳_START_A_PROJECT-LET'S_BUILD-152238?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Start a project" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/"><img src="https://img.shields.io/badge/↗_MY_NETWORK-CONNECT-152238?style=for-the-badge&labelColor=0B1220&color=818CF8" alt="Professional network" /></a>
+  &nbsp;
+  <a href="https://github.com/devarsh790?tab=repositories"><img src="https://img.shields.io/badge/⌘_CODE_ARCHIVE-BROWSE-152238?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Browse repositories" /></a>
 </div>
 
 <br/>
@@ -93,15 +95,18 @@ A few projects that reflect the areas I enjoy building in.
 - **Reliability** — thoughtful API design, data handling, and testing.
 - **Growth** — learning continuously and improving through building.
 
-## 06 / Start a Conversation
+## 06 / Open Channel
 
-I’m open to **Full-Stack Developer opportunities, internships, and meaningful collaborations**.
+Have an idea, a role, or a project worth building? I’d be glad to hear about it.
 
 <div align="center">
 
-**Devarsh Soni**  
-[LinkedIn](https://www.linkedin.com/in/devarsh-soni-452b723b7/) &nbsp;·&nbsp; [Email](mailto:devarshsoni38@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/devarsh790)
+<a href="mailto:devarshsoni38@gmail.com"><img src="https://img.shields.io/badge/✉_SEND_A_NOTE-EMAIL-0B1220?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Send an email" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/"><img src="https://img.shields.io/badge/↗_SAY_HELLO-LINKEDIN-0B1220?style=for-the-badge&labelColor=0B1220&color=818CF8" alt="Say hello on LinkedIn" /></a>
 
-<sub>Designed with intention. Built one commit at a time.</sub>
+<br/><br/>
+
+<sub>DEVARSH SONI &nbsp;·&nbsp; Designed with intention. Built one commit at a time.</sub>
 
 </div>
