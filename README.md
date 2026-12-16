@@ -4,17 +4,15 @@
   <img src="assets/profile-banner.svg" width="100%" alt="Devarsh Soni — Full-Stack Developer" />
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:devarshsoni38@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/devarsh790?tab=repositories">Repositories</a>
+</p>
 
-<div align="center">
-  <a href="mailto:devarshsoni38@gmail.com"><img src="https://img.shields.io/badge/✳_START_A_PROJECT-LET'S_BUILD-152238?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Start a project" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/"><img src="https://img.shields.io/badge/↗_MY_NETWORK-CONNECT-152238?style=for-the-badge&labelColor=0B1220&color=818CF8" alt="Professional network" /></a>
-  &nbsp;
-  <a href="https://github.com/devarsh790?tab=repositories"><img src="https://img.shields.io/badge/⌘_CODE_ARCHIVE-BROWSE-152238?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Browse repositories" /></a>
-</div>
-
-<br/>
+---
 
 ## 01 / The Overview
 
@@ -47,36 +45,36 @@ A few projects that reflect the areas I enjoy building in.
     <td width="50%" valign="top">
       <strong>01 — AI-Powered Cloud ERP Suite</strong><br/>
       Cloud-oriented business application and ERP workflows.<br/>
-      <a href="https://github.com/devarsh790/AI-Powered-Cloud-ERP-Suite-">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/AI-Powered-Cloud-ERP-Suite-">View source ↗</a>
     </td>
     <td width="50%" valign="top">
       <strong>02 — CV Enhancer</strong><br/>
       A web application focused on CV and resume improvement.<br/>
-      <a href="https://github.com/devarsh790/cv-enhancer01">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/cv-enhancer01">View source ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>03 — Blood Bank Management System</strong><br/>
       Digital record management and blood bank workflows.<br/>
-      <a href="https://github.com/devarsh790/Blood-Bank-Management-System">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/Blood-Bank-Management-System">View source ↗</a>
     </td>
     <td width="50%" valign="top">
       <strong>04 — Local Task Hub</strong><br/>
       A task management project built around everyday productivity.<br/>
-      <a href="https://github.com/devarsh790/local-task-hub">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/local-task-hub">View source ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>05 — Dockerized Full Stack Web</strong><br/>
       Full-stack development with containerized setup.<br/>
-      <a href="https://github.com/devarsh790/Dockerized-full-stack-web">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/Dockerized-full-stack-web">View source ↗</a>
     </td>
     <td width="50%" valign="top">
       <strong>06 — AWS React Project</strong><br/>
       Frontend development and cloud platform exploration.<br/>
-      <a href="https://github.com/devarsh790/aws-react-project">Explore repository ↗</a>
+      <a href="https://github.com/devarsh790/aws-react-project">View source ↗</a>
     </td>
   </tr>
 </table>
@@ -95,18 +93,17 @@ A few projects that reflect the areas I enjoy building in.
 - **Reliability** — thoughtful API design, data handling, and testing.
 - **Growth** — learning continuously and improving through building.
 
-## 06 / Open Channel
+## 06 / Contact
 
-Have an idea, a role, or a project worth building? I’d be glad to hear about it.
+I’m open to **Full-Stack Developer opportunities, internships, and meaningful collaborations**.
+
+**Devarsh Soni**  
+LinkedIn: [linkedin.com/in/devarsh-soni](https://www.linkedin.com/in/devarsh-soni-452b723b7/)  
+Email: [devarshsoni38@gmail.com](mailto:devarshsoni38@gmail.com)  
+GitHub: [github.com/devarsh790](https://github.com/devarsh790)
+
+---
 
 <div align="center">
-
-<a href="mailto:devarshsoni38@gmail.com"><img src="https://img.shields.io/badge/✉_SEND_A_NOTE-EMAIL-0B1220?style=for-the-badge&labelColor=0B1220&color=67E8F9" alt="Send an email" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/devarsh-soni-452b723b7/"><img src="https://img.shields.io/badge/↗_SAY_HELLO-LINKEDIN-0B1220?style=for-the-badge&labelColor=0B1220&color=818CF8" alt="Say hello on LinkedIn" /></a>
-
-<br/><br/>
-
-<sub>DEVARSH SONI &nbsp;·&nbsp; Designed with intention. Built one commit at a time.</sub>
-
+  <sub>Designed with intention. Built one commit at a time.</sub>
 </div>
