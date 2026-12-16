@@ -8,8 +8,8 @@
 Building useful products with clean interfaces, reliable APIs, and thoughtful engineering.
 
 [![GitHub](https://img.shields.io/badge/GitHub-devarsh790-181717?style=for-the-badge&logo=github)](https://github.com/devarsh790)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/devarsh-soni-452b723b7/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devarshsoni38@gmail.com)
 
 </div>
 
@@ -81,8 +81,9 @@ A selection of repositories to explore. Open each project for its source code, s
 I'm open to conversations about software development, collaboration, and entry-level Full Stack Developer opportunities.
 
 - GitHub: [@devarsh790](https://github.com/devarsh790)
-- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
-- Portfolio: [Add your portfolio URL](#)
+- LinkedIn: [Devarsh Soni](https://www.linkedin.com/in/devarsh-soni-452b723b7/)
+- Email: [devarshsoni38@gmail.com](mailto:devarshsoni38@gmail.com)
+- Portfolio: Coming soon
 
 ---
 
