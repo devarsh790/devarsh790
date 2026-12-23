@@ -22,13 +22,13 @@ I work across the stack: shaping clean user experiences, building backend logic 
 ## `02 / TECH STACK`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,nodejs,python,mysql,aws,docker,git,github,postman&perline=6" alt="React, JavaScript, HTML, CSS, Node.js, Python, MySQL, AWS, Docker, Git, GitHub and Postman" />
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,nodejs,python,java,mysql,aws,docker,git,github,postman&perline=6" alt="React, JavaScript, HTML, CSS, Node.js, Python, Java, MySQL, AWS, Docker, Git, GitHub and Postman" />
 </div>
 
 | Area | Tools & technologies |
 |:--|:--|
 | **Frontend** | React · JavaScript · HTML5 · CSS3 |
-| **Backend** | Node.js · Python · REST APIs |
+| **Backend** | Node.js · Python · Java · REST APIs |
 | **Database** | SQL · MySQL |
 | **Cloud & DevOps** | AWS · Docker |
 | **Developer tools** | Git · GitHub · Postman · VS Code |
@@ -89,6 +89,12 @@ I work across the stack: shaping clean user experiences, building backend logic 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devarsh790&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Most used programming languages" />
   <br/>
   <img width="70%" src="https://streak-stats.demolab.com?user=devarsh790&hide_border=true&background=0D1117&ring=8B5CF6&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+</div>
+
+### Contribution garden
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devarsh790/devarsh790/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
 </div>
 
 ---
